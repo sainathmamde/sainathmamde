@@ -1,4 +1,4 @@
-<a href="https://sainathmamde.github.io"><img src="https://sainathmamde.github.io/img/github-banner.png" alt="Sainath Mamde — Machine learning for single-cell biology" width="100%"></a>
+<a href="https://sainathmamde.github.io"><img src="https://sainathmamde.github.io/img/github-banner-v2.png" alt="Sainath Mamde — Machine learning for single-cell biology" width="100%"></a>
 
 ### Hi, I'm Sainath 👋
 
