@@ -2,7 +2,7 @@
 
 ### Hi, I'm Sainath 👋
 
-I'm a computational biologist building **interpretable machine learning for single-cell multi-omics**. I'm a PhD candidate in Bioengineering at **UC San Diego** (Ren Lab), finishing in March 2027, and previously worked as a machine learning engineer at an early-stage biotech.
+I'm a computational biologist building **interpretable machine learning for single-cell multi-omics**. I'm a PhD candidate in Bioengineering at **UC San Diego** (Ren Lab), finishing in early 2027, and previously worked as a machine learning engineer at an early-stage biotech.
 
 - 🧬 Integrating six single-cell assay types across **4M+ nuclei**: RNA, chromatin accessibility, DNA methylation, histone marks, 3D genome and spatial
 - 🤖 Building interpretable, validated models that identify rare cell states and explain their predictions
