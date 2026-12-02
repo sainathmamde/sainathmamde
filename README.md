@@ -6,7 +6,7 @@ I'm a computational biologist building **interpretable machine learning for sing
 
 - 🧬 Integrating six single-cell assay types across **4M+ nuclei**: RNA, chromatin accessibility, DNA methylation, histone marks, 3D genome and spatial
 - 🤖 Building interpretable, validated models that identify rare cell states and explain their predictions
-- 🧠 Building **scAgent**, a multi-agent LLM system that runs single-cell analysis from a plain-language goal
+- 🧠 Building **scOmicsAgent**, a multi-agent LLM system that runs single-cell analysis from a plain-language goal
 - 🔬 Applying them to aging, senescence, Alzheimer's disease and heart failure
 - 💼 Open to industry roles in computational biology and machine learning from 2027
 
@@ -14,7 +14,7 @@ I'm a computational biologist building **interpretable machine learning for sing
 
 | | |
 | --- | --- |
-| **[scAgent](https://github.com/sainathmamde/scagent)** | Multi-agent, tool-using LLM system for single-cell analysis. A planner writes a step plan with acceptance criteria, an executor carries it out through typed Scanpy tools, a reviewer checks each step against those criteria and sends work back, and a writer produces the report. No free-form code, every step logged, an eval harness that scores runs against published labels, and support for Claude or open-weight models. [Project page →](https://sainathmamde.github.io/projects/scagent.html) |
+| **[scOmicsAgent](https://github.com/sainathmamde/scagent)** | Multi-agent, tool-using LLM system for single-cell analysis. A planner writes a step plan with acceptance criteria, an executor carries it out through typed Scanpy tools, a reviewer checks each step against those criteria and sends work back, and a writer produces the report. No free-form code, every step logged, an eval harness that scores runs against published labels, and support for Claude or open-weight models. [Project page →](https://sainathmamde.github.io/projects/scomicsagent.html) |
 | **[SenLearner](https://github.com/sainathmamde/senlearner)** | Interpretable ML for identifying senescent cells in single-cell data: per-cell-type labels, sparse L1 logistic regression, calibrated probabilities and SHAP explanations. |
 | **[Aging liver senescence](https://github.com/sainathmamde/Spatial-and-epigenetic-programs-underlie-heterogeneous-cellular-senescence-in-the-aging-liver)** | Analysis code for *Spatial and epigenetic programs underlie heterogeneous cellular senescence in the aging liver* (bioRxiv 2026): 10x Multiome, snm3C-seq, Paired-Tag and MERFISH. |
 
